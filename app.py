@@ -1,7 +1,7 @@
 import streamlit as st
 from datetime import date
 import random
-from application_functions import temperature_of_city, get_news, news_summarizer, smart_planner
+from application_function import temperature_of_city, get_news, news_summarizer, smart_planner
 
 # --- Page Configuration ---
 st.set_page_config(

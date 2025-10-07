@@ -51,16 +51,3 @@ It bridges the gap between **technical implementation** and **business process i
 
 ---
 
-### 🛠️ How to Run Locally
-```bash
-# Clone the repository
-git clone https://github.com/shubh81139/Morning-Buddy.git
-
-# Navigate into the folder
-cd Morning-Buddy
-
-# Install dependencies
-pip install -r requirements.txt
-
-# Run the application
-python app.py

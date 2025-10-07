@@ -8,7 +8,7 @@ import datetime
 load_dotenv()
 
 
-api_key= os.getenv("GOOGLE_API_KEY")
+api_key= os.getenv("AIzaSyAjspR3LQdhwoW8iaOexIvpVPUBKMbEIKk")
 if not api_key:
     raise  ValueError("API key  not found")
 
@@ -29,7 +29,7 @@ def get_weather(city: str):
     """
     try:
         api_key = "d9a72f40830629cee460b8964d7847c9"
-        url = f"https://api.openweathermap.org/data/2.5/weather?q={city}&appid={api_key}"
+        url = f"https://api.openweathermap.org/data/2.5/weather?q={city}&appid={a0211ee3232c9ded89eb15619a302ae2}"
         response = requests.get(url)
         response.raise_for_status()
         return response.json()
